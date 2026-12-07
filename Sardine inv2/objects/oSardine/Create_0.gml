@@ -154,7 +154,7 @@ flashShader = shWhiteFlash;
 	//global.A_inv[inv, Inventory.quantity] = 0;
 //}
 
-//showinventory = false;
+//show_inventory = false;
 
 //selectedItem = 0;
 

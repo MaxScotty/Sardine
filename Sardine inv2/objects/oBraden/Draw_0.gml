@@ -98,9 +98,21 @@ draw_set_valign(fa_top);
 show_debug_message(instance_exists(oItemManager))
 
 //получаем сколько монет
-var _gg = item_get_slot_number(global.item_list.coin);
+//var _gg = item_get_slot_number(global.item_list.coin);
 
-var _coin_got = ((_gg != -1) ? (oItemManager.inv[_gg].number) : (0));
+var _coin_got = 0;
+
+for (var i = 0; i < array_length(global.inv); i++)
+{
+	var _item = global.inv[i];
+	
+	if _item == -1 { continue; }
+	
+	if _item.Name == global.item_list.coin.Name
+	{
+		_coin_got += _item.number;
+	}
+}
 //рисуем предметы
 if posSubMenu == 0
 {

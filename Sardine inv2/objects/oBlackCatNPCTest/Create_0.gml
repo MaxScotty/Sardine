@@ -6,15 +6,15 @@ depth = -bbox_bottom;
 //States
 NPCstates = {
 	idle: {
-		left: sBCleft,
-		right: sBCright,
+		left: sBCright,
+		right: sBCleft,
 		down: sBCdown,
 		up: sBCup
 	},
 	
 	walk: {
-		left: sBc_Walk_Left,
-		right: sBc_Walk_Right,
+		left: sBc_Walk_Right,
+		right: sBc_Walk_Left,
 		down: sBc_Walk_Down,
 		up: sBC_Walk_UP
 	}

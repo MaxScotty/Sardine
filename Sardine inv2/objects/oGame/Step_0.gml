@@ -18,7 +18,7 @@ if keyboard_check_pressed(vk_f4)
 
 if create_textbox
 {
-	if !instance_exists(oTextbox) && oItemManager.showInv == false
+	if !instance_exists(oTextbox) && oItemManager.show_inv == false
 	{
 		CreateTextbox(textbox_text_id);	
 		textbox_text_id = "";

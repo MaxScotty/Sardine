@@ -48,7 +48,7 @@ global.item_list =
 				{
 					instance_destroy(oTextbox);
 					can_swap = true;
-					showInv = false;
+					show_inv = false;
 					//delete_item(item_get_from_pos(posX, posY));	
 				}
 			}
@@ -79,7 +79,7 @@ global.item_list =
 				{
 					instance_destroy(oTextbox);
 					can_swap = true;
-					showInv = false;
+					show_inv = false;
 					//delete_item(item_get_from_pos(posX, posY));	
 				}
 			}
@@ -150,7 +150,7 @@ global.item_list =
 								oGame.textbox_text_id = "Quest Completed - yes yes";
 								
 								can_swap = true;
-								showInv = false;
+								show_inv = false;
 								delete_item(global.item_list.flower)
 								//delete_item(item_get_from_pos(posX, posX));
 							//}

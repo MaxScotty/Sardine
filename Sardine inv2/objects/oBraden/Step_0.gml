@@ -14,11 +14,11 @@ sleep = true + false (true); sleep = false + false (false); sleep = true + true 
 */
 
 player_items = [];
-for (var i = 0; i < array_length(oItemManager.inv); i++)
+for (var i = 0; i < array_length(global.inv); i++)
 {
-	if oItemManager.inv[i] != noone && oItemManager.inv[i].cost > 0
+	if global.inv[i] != -1 && global.inv[i].cost > 0
 	{
-		array_push(player_items, oItemManager.inv[i]);	
+		array_push(player_items, global.inv[i]);
 	}
 }
 
@@ -132,7 +132,7 @@ if showShop && alphaShop >= 1 && !leave
 			{
 				
 				//если хватает монет
-				if instance_exists(oItemManager) && posCoins != -1 && oItemManager.inv[posCoins].number >= braden_items[pos].cost
+				if instance_exists(oItemManager) && posCoins != -1 && global.inv[posCoins].number >= braden_items[pos].cost
 				{
 					//платим
 					oItemManager.inv[posCoins].number -= braden_items[pos].cost;

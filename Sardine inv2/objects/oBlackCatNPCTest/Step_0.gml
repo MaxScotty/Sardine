@@ -20,7 +20,7 @@ var _face = DOWN
 //TALK
 if (place_meeting((x - 2), (y), oSardine) && oSardine.face == RIGHT && (!instance_exists(oTextbox)) && input_check("accept")) //or (place_meeting((x - 1), (y), oSardine) && oSardine.face == RIGHT && (!instance_exists(oTextbox)) && keyboard_check(vk_space)) 
 	{
-	    if input_check_pressed("accept") && oItemManager.showInv == false //or keyboard_check_pressed(vk_space)
+	    if input_check_pressed("accept") && oItemManager.show_inv == false //or keyboard_check_pressed(vk_space)
 		{
 	        CreateTextbox(text_id)
 			sprite_index = NPC_spr[_face];
@@ -31,7 +31,7 @@ if (place_meeting((x - 2), (y), oSardine) && oSardine.face == RIGHT && (!instanc
 
 if (place_meeting((x), (y + 2), oSardine) && oSardine.face == UP && (!instance_exists(oTextbox)) && input_check("accept")) //or (place_meeting((x), (y + 1), oSardine) && oSardine.face == UP && (!instance_exists(oTextbox)) && keyboard_check(vk_space))
 	{
-	    if input_check_pressed("accept") && oItemManager.showInv == false   //or keyboard_check_pressed(vk_space)
+	    if input_check_pressed("accept") && oItemManager.show_inv == false   //or keyboard_check_pressed(vk_space)
 		{
 	        CreateTextbox(text_id)
 			sprite_index = NPC_spr[_face];
@@ -42,7 +42,7 @@ if (place_meeting((x), (y + 2), oSardine) && oSardine.face == UP && (!instance_e
 
 if (place_meeting((x + 2), (y), oSardine) && oSardine.face == LEFT && (!instance_exists(oTextbox)) && input_check("accept")) //or (place_meeting((x + 1), (y), oSardine) && oSardine.face == LEFT && (!instance_exists(oTextbox)) && keyboard_check(vk_space))
 	{
-	    if input_check_pressed("accept") && oItemManager.showInv == false //or keyboard_check_pressed(vk_space)
+	    if input_check_pressed("accept") && oItemManager.show_inv == false //or keyboard_check_pressed(vk_space)
 		{
 			CreateTextbox(text_id)
 			sprite_index = NPC_spr[_face];
@@ -53,7 +53,7 @@ if (place_meeting((x + 2), (y), oSardine) && oSardine.face == LEFT && (!instance
 
 if (place_meeting((x), (y - 2), oSardine) && oSardine.face == DOWN && (!instance_exists(oTextbox)) && input_check("accept")) //or (place_meeting((x), (y - 1), oSardine) && oSardine.face == DOWN && (!instance_exists(oTextbox)) && keyboard_check(vk_space))
 	{
-	    if input_check_pressed("accept") && oItemManager.showInv == false //or keyboard_check_pressed(vk_space)
+	    if input_check_pressed("accept") && oItemManager.show_inv == false //or keyboard_check_pressed(vk_space)
 		{
 	        CreateTextbox(text_id)
 			sprite_index = NPC_spr[_face];

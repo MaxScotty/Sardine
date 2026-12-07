@@ -5,7 +5,7 @@ if(interactable == false)
 
 if (place_meeting((x), (y + 2), oSardine) && oSardine.face == UP && (!instance_exists(oTextbox)) && keyboard_check_pressed(ord("E"))) //or (place_meeting((x), (y + 1), oSardine) && oSardine.face == UP && (!instance_exists(oTextbox)) && keyboard_check(vk_space))
 {
-	if keyboard_check_pressed(ord("E")) && oItemManager.showInv == false   //or keyboard_check_pressed(vk_space)
+	if keyboard_check_pressed(ord("E")) && !oItemManager.show_inv   //or keyboard_check_pressed(vk_space)
 	{
 		is_opening = true;
 		move_speed = 0;

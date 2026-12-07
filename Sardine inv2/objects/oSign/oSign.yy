@@ -31,10 +31,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"spr_sign",
-    "path":"sprites/spr_sign/spr_sign.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

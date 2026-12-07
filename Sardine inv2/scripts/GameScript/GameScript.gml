@@ -79,7 +79,7 @@ switch(_text_id) {
 		OptionScript("I will wait for Max", "Quest - no");
 	break;
 	case "Quest - yes":
-		TextScript("Don't come back withough the flower!", "OtherCharacter");
+		TextScript("Don't come back without the flower!", "OtherCharacter");
 		global.QuestStatus[? "The flower quest"] = 1;
 		break;
 	case "Quest - no":
@@ -102,7 +102,7 @@ switch(_text_id) {
 		if _item != -1
         {
 			oItemManager.can_swap = false;
-			oItemManager.showInv = true;
+			oItemManager.show_inv = true;
 			global.canUseItem = false
 			
 			TextScript("");
